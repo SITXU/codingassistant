@@ -1,0 +1,86 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run coding assistant",
+			"type": "shell",
+			"command": "cd /d \"c:\\Users\\simra\\Desktop\\codingassistant\" && .\\venv\\Scripts\\python.exe caa.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Run coding assistant",
+			"type": "shell",
+			"command": "cd /d \"c:\\Users\\simra\\Desktop\\codingassistant\" && .\\venv\\Scripts\\python.exe caa.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Run coding assistant",
+			"type": "shell",
+			"command": "cd /d \"c:\\Users\\simra\\Desktop\\codingassistant\" && .\\venv\\Scripts\\python.exe caa.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Validate Python files",
+			"type": "shell",
+			"command": "cd /d \"c:\\Users\\simra\\Desktop\\codingassistant\" && .\\venv\\Scripts\\python.exe -m py_compile caa.py streamlitfrontend.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Run Streamlit frontend",
+			"type": "shell",
+			"command": "cd /d \"c:\\Users\\simra\\Desktop\\codingassistant\" && .\\venv\\Scripts\\python.exe -m streamlit run streamlitfrontend.py",
+			"args": [],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Run Streamlit frontend",
+			"type": "shell",
+			"command": "cd /d \"c:\\Users\\simra\\Desktop\\codingassistant\" && .\\venv\\Scripts\\python.exe -m streamlit run streamlitfrontend.py",
+			"args": [],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Verify import symbol",
+			"type": "shell",
+			"command": "cd /d \"c:\\Users\\simra\\Desktop\\codingassistant\" && .\\venv\\Scripts\\python.exe -c \"import caa; print('HAS_RUN', hasattr(caa, 'run_coding_assistant')); print('MODULE', caa.__file__); print('DIR_SAMPLE', [n for n in dir(caa) if n.startswith('run_')])\"",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Validate Python files",
+			"type": "shell",
+			"command": "cd /d \"c:\\Users\\simra\\Desktop\\codingassistant\" && .\\venv\\Scripts\\python.exe -m py_compile caa.py streamlitfrontend.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "test"
+		},
+		{
+			"label": "Run Streamlit frontend",
+			"type": "shell",
+			"command": "cd /d \"c:\\Users\\simra\\Desktop\\codingassistant\" && .\\venv\\Scripts\\python.exe -m streamlit run streamlitfrontend.py",
+			"args": [],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "test"
+		}
+	]
+}
