@@ -6,3 +6,7 @@ python-dotenv
 openai
 pytest
 streamlit
+fastapi
+ollama
+uvicorn
+requests
