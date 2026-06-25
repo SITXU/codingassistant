@@ -1,0 +1,12 @@
+autogen
+autogen-agentchat
+autogen-core
+autogen-ext
+python-dotenv
+openai
+pytest
+streamlit
+fastapi
+ollama
+uvicorn
+requests
