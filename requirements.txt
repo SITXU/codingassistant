@@ -10,3 +10,7 @@ fastapi
 ollama
 uvicorn
 requests
+mem0ai 
+chromadb 
+sentence-transformers
+redis
